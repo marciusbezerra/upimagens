@@ -1,0 +1,53 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+	<html>
+		<head>
+		<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+		<title>Sirety Image Resource - Easy Share</title>		
+		<script src="includes/prototype-1.6.0.2.js" type="text/javascript"></script>
+		<script src="includes/clipboard.js" type="text/javascript"></script>
+		<link rel="stylesheet" type="text/css" href="css/default.css">
+		<style type="text/css">
+		<!--
+			body,td,th {
+			font-family: Verdana, Arial, Helvetica, sans-serif;
+			font-size: 10px;
+			}
+		-->
+		</style>
+		</head>
+		<script>
+			function turnback(){
+				window.location='index.php';			
+			}
+		</script>		
+		<body><br />
+		<table width="500" border="1" align="center" cellpadding="5" cellspacing="0">
+		  <tr bgcolor="#CCCCCC">
+		    <td scope="col">The link for your image is:</td>
+		  </tr>
+		  <tr>
+		    <td><a href="edata/8ccb6d1dccf636a7c0cb9936b2c7dbf0.jpg" name="linkreal" id="linkreal" target="_blank" alt="">http://images.sirety.com/edata/8ccb6d1dccf636a7c0cb9936b2c7dbf0.jpg</a></td>
+		  </tr>
+		  <tr>
+		    <td width="100%"><div id="copied1"><input type="button" style="cursor:pointer;" class="submitIndex" value="Copy link to clipboard" onclick="copyToClipboard('linkreal', this, 0)">&nbsp;</div></td>
+		  </tr>
+		  <tr height="10">
+		    <td></td>
+		  </tr>
+		  <tr bgcolor="#CCCCCC">
+		    <td>The link for your thumb image is:</td>
+		  </tr>
+		  <tr>
+		    <td><a href="ethumb/8ccb6d1dccf636a7c0cb9936b2c7dbf0.jpg" name="linkthumb" id="linkthumb" target="_blank" alt="">http://images.sirety.com/ethumb/8ccb6d1dccf636a7c0cb9936b2c7dbf0.jpg</a></td>
+		  </tr>
+		  <tr>
+		    <td width="100%"><div id="copied2"><input type="button" style="cursor:pointer;" class="submitIndex" value="Copy link to clipboard" onclick="copyToClipboard('linkthumb', this, 1)">&nbsp;</div></td>
+		  </tr>
+		</table>
+		<p align="center"><img src="ethumb/8ccb6d1dccf636a7c0cb9936b2c7dbf0.jpg" alt=""/></p>
+		<p align="center">
+		  <input type="button" value="Back" style="cursor:pointer;" class="submitIndex" onclick="turnback();"/>
+		</p>		
+		</body>
+		</html>
+		
