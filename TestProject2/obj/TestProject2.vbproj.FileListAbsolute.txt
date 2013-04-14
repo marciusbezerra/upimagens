@@ -1,7 +1,0 @@
-D:\SistemasUva\UpImagens\TestProject2\bin\TestProject2.dll
-D:\SistemasUva\UpImagens\TestProject2\bin\TestProject2.pdb
-D:\SistemasUva\UpImagens\TestProject2\bin\TestProject2.xml
-D:\SistemasUva\UpImagens\TestProject2\obj\Debug\ResolveAssemblyReference.cache
-D:\SistemasUva\UpImagens\TestProject2\obj\Debug\TestProject2.dll
-D:\SistemasUva\UpImagens\TestProject2\obj\Debug\TestProject2.xml
-D:\SistemasUva\UpImagens\TestProject2\obj\Debug\TestProject2.pdb

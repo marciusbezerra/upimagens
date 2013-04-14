@@ -1,9 +1,0 @@
-D:\SistemasUva\UpImagens\UpImagens\obj\Debug\ResolveAssemblyReference.cache
-D:\SistemasUva\UpImagens\UpImagens\obj\Debug\UpImagens.Form1.resources
-D:\SistemasUva\UpImagens\UpImagens\obj\Debug\UpImagens.Properties.Resources.resources
-D:\SistemasUva\UpImagens\UpImagens\obj\Debug\UpImagens.csproj.GenerateResource.Cache
-D:\SistemasUva\UpImagens\UpImagens\bin\Debug\UpImagens.exe
-D:\SistemasUva\UpImagens\UpImagens\bin\Debug\UpImagens.pdb
-D:\SistemasUva\UpImagens\UpImagens\obj\Debug\UpImagens.exe
-D:\SistemasUva\UpImagens\UpImagens\obj\Debug\UpImagens.pdb
-D:\SistemasUva\UpImagens\UpImagens\obj\Debug\UpImagens.upUC.resources
